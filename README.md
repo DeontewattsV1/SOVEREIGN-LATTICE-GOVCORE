@@ -123,3 +123,9 @@ make install && make test
 <div align="center">
 <sub>Built by <a href="https://github.com/DeontewattsV1">DeontewattsV1</a> · Governance-grade. Human-protected. Auditable.</sub>
 </div>
+
+## Moved
+
+Moved to DeontewattsV1/UNISON-StateBench/sources/SOVEREIGN-LATTICE-GOVCORE
+
+This repository is archived. The maintained copy is at https://github.com/DeontewattsV1/UNISON-StateBench/sources/SOVEREIGN-LATTICE-GOVCORE
